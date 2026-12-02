@@ -14,7 +14,8 @@ import os
 #   Brown butter gives nutty depth with no extra ingredient.
 # - Sweet honey + warm chilli + salty crunch is the twist: three
 #   flavours on one slice, each named so the reader can taste it.
-# - Method stays to one pan, ~2 minutes, quantities in every step.
+# - Method stays to one pan, ~2 minutes, quantities in every step;
+#   the flip is named ("flipping once") so both sides crisp evenly.
 
 TITLE = "Midnight Brown-Butter Honey Toast"
 
@@ -28,7 +29,8 @@ INGREDIENTS = (
 METHOD = (
     "Melt the butter in a pan over medium heat until it foams, turns "
     "golden, and smells like toasted hazelnuts -- about 90 seconds. "
-    "Fry the bread in it until the edges go deep amber and crisp."
+    "Fry the bread in it, flipping once, until both sides go deep "
+    "amber and crisp."
 )
 
 FINISH = (
