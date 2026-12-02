@@ -9,11 +9,36 @@ No network, no input, no dependencies -- stdlib only.
 
 import os
 
-RECIPE = """Midnight Brown-Butter Honey Toast
+# Recipe design (why these choices):
+# - Exactly four pantry staples: butter, honey, chilli flakes, flaky salt.
+#   Brown butter gives nutty depth with no extra ingredient.
+# - Sweet honey + warm chilli + salty crunch is the twist: three
+#   flavours on one slice, each named so the reader can taste it.
+# - Method stays to one pan, ~2 minutes, quantities in every step.
 
-One thick slice of white bread. 1 tbsp salted butter, 1 tsp honey, a pinch of chilli flakes, a pinch of flaky sea salt.
+TITLE = "Midnight Brown-Butter Honey Toast"
 
-Melt the butter in a pan over medium heat until golden and nutty -- about 90 seconds. Fry the bread in it until crisp and amber at the edges. Lift onto a plate, drizzle the honey in slow ribbons so it pools in the craters, then scatter the chilli flakes and salt. Sweet, salty, warmly spiced, with a shattering crunch. Eat it standing up, over the sink, at midnight."""
+BREAD = "One thick slice of white bread."
+
+INGREDIENTS = (
+    "1 tbsp salted butter, 1 tsp honey, "
+    "a pinch of chilli flakes, a pinch of flaky sea salt."
+)
+
+METHOD = (
+    "Melt the butter in a pan over medium heat until it foams, turns "
+    "golden, and smells like toasted hazelnuts -- about 90 seconds. "
+    "Fry the bread in it until the edges go deep amber and crisp."
+)
+
+FINISH = (
+    "Lift onto a plate, drizzle the honey in slow ribbons so it pools "
+    "in the craters, then scatter the chilli flakes and salt. Sweet, "
+    "salty, warmly spiced, with a shattering crunch. Eat it standing "
+    "up, over the sink, at midnight."
+)
+
+RECIPE = "\n\n".join([TITLE, f"{BREAD} {INGREDIENTS}", METHOD, FINISH])
 
 OUTPUT_PATH = "/output/entry.txt"
 
